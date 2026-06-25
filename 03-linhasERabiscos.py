@@ -9,11 +9,11 @@ def iniciar_figura_nova(event):
     elif tipo_figura_var.get() == 'Rabisco':
         figura_nova = ("rabisco", [(event.x, event.y)])
     elif tipo_figura_var.get() == 'Retângulo':
-        figura_nova = 
+        figura_nova = ("Retangulo", (event.x, event.y, event.x, event.y))
     elif tipo_figura_var.get() == 'Oval':
-        figura_nova =
+        figura_nova =  ("Oval", (event.x, event.y, event.x, event.y))
     else: #circulo
-        figura_nova =
+        figura_nova = ("Circulo", (event.x, event.y, event.x, event.y))
 
 # Quando mouse é movido com o botão pressionado
 def atualizar_figura_nova(event):
